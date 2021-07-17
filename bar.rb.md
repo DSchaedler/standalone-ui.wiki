@@ -16,11 +16,11 @@ Returns an `array` containing `primitive` `hashes` that compose the bar. The bar
 # Additional Methods
 The following methods have the same functionality and keywords as `bar` excluding `align`. They are called by `bar` to return the correctly aligned result.  
 
-`left_bar`  
+`bar_left`  
 Returns a left aligned bar.  
 
-`center_bar`  
+`bar_center`  
 Returns a centered bar.
 
-`right_bar`  
+`bar_right`  
 Returns a right aligned bar.
