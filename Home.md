@@ -7,8 +7,8 @@ The module's functions are detailed in the [Github Wiki](https://github.com/DSch
 # Usage
 1. Copy the `lib` folder into your project folder.
 2. In `app/main.rb`, type `require 'lib/sui.rb'` at the top of the file.
-3. In `app/main.rb`, type `include SUI` to load the module.
-4. In `app/main.rb`, type `SUI.ui_update` to enable interactive elements.
+3. In `app/main.rb`, at the top of `tick`, type `include SUI` to load the module.
+4. In `app/main.rb`, after `include SUI`, type `SUI.ui_update` to enable interactive elements.
 
 # Files
 [lib/sui.rb](https://github.com/DSchaedler/standalone-ui/wiki/sui.rb)  
