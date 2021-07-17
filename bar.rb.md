@@ -1,5 +1,5 @@
 # Methods
-`bar(x:, y:, percent:, w: 100, h: 20, border: true, bar_color: [0, 0, 0], border_color[0, 0, 0], padding: 2, algin: :left`  
+`bar(x:, y:, percent:, w: 100, h: 20, border: true, bar_color: [0, 0, 0], border_color[0, 0, 0], padding: 2, algin: :left)`  
 Returns an `array` containing `primitive` `hashes` that compose the bar. The bar's length is scaled by `percent`.
 - `x`: `integer` or `float` containing the bar's `x` origin.
 - `y`: `integer` or `float` containing the bar's `y` origin.
